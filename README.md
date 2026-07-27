@@ -83,7 +83,7 @@ The backend returns a predicted **battery stress value**, which updates in real 
 ### Backend (Required)
 - Python  
 - Flask  
-- Trained ML model (`battery_stress_model.pkl` or similar)
+- Trained ML model (`battery_stress_model.pkl`)
 
 ---
 
